@@ -123,7 +123,7 @@ It supports the full spectrum of video streaming protocols, from simple MP4 file
 
 <div align="center">
 
-[![Download Video Player](https://img.shields.io/badge/⬇️_DOWNLOAD_VIDEO_PLAYER-0284C7?style=for-the-badge&logo=download&logoColor=white&labelColor=0C4A6E)](https://share.google/CnpFBUAtV0a6y1evk)
+[![Download Video Player](https://img.shields.io/badge/⬇️_DOWNLOAD_VIDEO_PLAYER-0284C7?style=for-the-badge&logo=download&logoColor=white&labelColor=0C4A6E)](https://share.google/RApc45zgyyw2IQFkQ)
 
 </div>
 
@@ -139,7 +139,7 @@ Click below to access the download portal:
 
 <br>
 
-[![Download Video Player](https://img.shields.io/badge/⬇️_DOWNLOAD_VIDEO_PLAYER-F43F5E?style=for-the-badge&logo=download&logoColor=white&labelColor=9F1239)](https://share.google/CnpFBUAtV0a6y1evk)
+[![Download Video Player](https://img.shields.io/badge/⬇️_DOWNLOAD_VIDEO_PLAYER-F43F5E?style=for-the-badge&logo=download&logoColor=white&labelColor=9F1239)](https://share.google/RApc45zgyyw2IQFkQ)
 
 <br>
 
@@ -234,7 +234,7 @@ sudo apt install ffmpeg
 
 <div align="center">
 
-[![Download Video Player](https://img.shields.io/badge/⬇️_DOWNLOAD_VIDEO_PLAYER-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/CnpFBUAtV0a6y1evk)
+[![Download Video Player](https://img.shields.io/badge/⬇️_DOWNLOAD_VIDEO_PLAYER-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/RApc45zgyyw2IQFkQ)
 
 </div>
 
@@ -465,7 +465,7 @@ No, it requires internet for URL streams.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Video Player](https://img.shields.io/badge/🔑_GET_VIDEO_PLAYER-FACC15?style=for-the-badge&logo=vlcmediaplayer&logoColor=black&labelColor=92400E)](https://share.google/CnpFBUAtV0a6y1evk)
+[![Get Video Player](https://img.shields.io/badge/🔑_GET_VIDEO_PLAYER-FACC15?style=for-the-badge&logo=vlcmediaplayer&logoColor=black&labelColor=92400E)](https://share.google/RApc45zgyyw2IQFkQ)
 
 **⭐ Star this repository if it helped! ⭐**
 
